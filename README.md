@@ -8,6 +8,15 @@
 
 Corporate website and digital catalog for Cipta Wira Tirta.
 
+## Features
+
+- **Console (`app/Console/`):** Core module and domain logic.
+- **Events (`app/Events/`):** Core module and domain logic.
+- **Exceptions (`app/Exceptions/`):** Core module and domain logic.
+- **Helpers (`app/Helpers/`):** Core module and domain logic.
+- **Http (`app/Http/`):** Core module and domain logic.
+- **Models (`app/Models/`):** Core module and domain logic.
+
 ## Stack
 
 <p align="center">
