@@ -10,7 +10,9 @@ Corporate website and digital catalog for Cipta Wira Tirta.
 
 ## Stack
 
-- **Runtime:** Node.js / TypeScript (`package.json`)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/stack-node.svg?v=1" alt="Tech Stack" width="100%" />
+</p>
 
 ## Structure
 
@@ -39,6 +41,8 @@ npm run build
 npm run start
 ```
 
----
-
-Maintained by **[Kardusinfo](https://github.com/Kardusinfo)** · [kardusinfo.com](https://kardusinfo.com)
+<p align="center">
+  <a href="https://kardusinfo.com">
+    <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/footer.svg?v=1" alt="Maintained by Kardusinfo" width="100%" />
+  </a>
+</p>
